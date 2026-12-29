@@ -1,0 +1,8 @@
+.communiktor-connection { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.communiktor-connection::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: #b32d2e; flex: none; }
+.communiktor-connection.is-ok::before { background: #18804d; }
+.communiktor-template__details { max-width: 520px; margin-top: 8px; }
+.communiktor-template__body { margin: 0 0 10px !important; padding: 10px 12px; background: #fff; border-left: 3px solid #18804d; white-space: pre-wrap; }
+.communiktor-template__details label { display: grid; grid-template-columns: 170px minmax(0, 1fr); align-items: center; gap: 10px; margin-bottom: 6px; }
+.communiktor-template__details label input { width: 100%; }
+@media (max-width: 782px) { .communiktor-template__details label { grid-template-columns: 1fr; gap: 2px; } }

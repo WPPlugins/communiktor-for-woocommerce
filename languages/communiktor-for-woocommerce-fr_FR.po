@@ -1,0 +1,318 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Communiktor for WooCommerce 1.1.2\n"
+"PO-Revision-Date: 2026-12-23 14:30+0100\n"
+"Last-Translator: Communiktor <support@communiktor.com>\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Communiktor for WooCommerce needs WooCommerce to be installed and active."
+msgstr "Communiktor for WooCommerce a besoin de WooCommerce, installé et activé."
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Add your Communiktor API key in WooCommerce > Settings > Communiktor."
+msgstr "Ajoutez votre clé d'API Communiktor dans WooCommerce > Réglages > Communiktor."
+
+msgid "the order must be waiting for its payment, in CFA francs (XAF), from 100 to 5,000,000."
+msgstr "la commande doit attendre son paiement, en francs CFA (XAF), de 100 à 5 000 000."
+
+#, php-format
+msgid "A payment link of %1$s was paid, but the order was not waiting for a payment anymore (%2$s). Send the order or refund the customer."
+msgstr "Un lien de paiement de %1$s a été payé, mais la commande n'attendait plus de paiement (%2$s). Envoyez la commande ou remboursez le client."
+
+#, php-format
+msgid "The order was paid with an older payment link, of %s. Its newer link can still be paid: tell the customer not to pay twice."
+msgstr "La commande a été payée avec un ancien lien de paiement, de %s. Son nouveau lien peut encore être payé : dites au client de ne pas payer deux fois."
+
+#, php-format
+msgid "Payment to check on order %s"
+msgstr "Paiement à vérifier sur la commande %s"
+
+#, php-format
+msgid "A payment link of %s was paid, but the total of the order changed since."
+msgstr "Un lien de paiement de %s a été payé, mais le total de la commande a changé depuis."
+
+msgid "Mobile money (payment link)"
+msgstr "Mobile money (lien de paiement)"
+
+msgid "WhatsApp message not sent: the order has no valid phone number."
+msgstr "Message WhatsApp non envoyé : la commande n'a pas de numéro de téléphone valide."
+
+#, php-format
+msgid "WhatsApp message sent to the customer (%s)."
+msgstr "Message WhatsApp envoyé au client (%s)."
+
+#, php-format
+msgid "WhatsApp message not sent: %s"
+msgstr "Message WhatsApp non envoyé : %s"
+
+#, php-format
+msgid "New-order alert not sent on WhatsApp: %s"
+msgstr "Alerte de nouvelle commande non envoyée sur WhatsApp : %s"
+
+msgid "WhatsApp: send the message of this status"
+msgstr "WhatsApp : envoyer le message de cet état"
+
+msgid "WhatsApp: send a mobile money payment link"
+msgstr "WhatsApp : envoyer un lien de paiement mobile money"
+
+#, php-format
+msgid "Payment link sent on WhatsApp: %s"
+msgstr "Lien de paiement envoyé sur WhatsApp : %s"
+
+#, php-format
+msgid "Payment link not sent: %s"
+msgstr "Lien de paiement non envoyé : %s"
+
+msgid "Communiktor"
+msgstr "Communiktor"
+
+msgid "Choose a number"
+msgstr "Choisissez un numéro"
+
+msgid "official WhatsApp API"
+msgstr "API officielle de WhatsApp"
+
+msgid "WhatsApp app"
+msgstr "application WhatsApp"
+
+msgid "Communiktor account"
+msgstr "Compte Communiktor"
+
+#, php-format
+msgid "Create an API key in your %s, paste it here and save: your WhatsApp numbers appear below."
+msgstr "Créez une clé d'API dans votre %s, collez-la ici et enregistrez : vos numéros WhatsApp apparaissent en dessous."
+
+msgid "Communiktor dashboard"
+msgstr "console Communiktor"
+
+msgid "API key"
+msgstr "Clé d'API"
+
+msgid "Saved. Fill in to change it."
+msgstr "Enregistrée. Remplissez pour la changer."
+
+msgid "Connection"
+msgstr "Connexion"
+
+msgid "Messages leave from"
+msgstr "Les messages partent de"
+
+msgid "Your WhatsApp number"
+msgstr "Votre numéro WhatsApp"
+
+msgid "Send a test message"
+msgstr "Envoyer un message de test"
+
+msgid "Order messages to your customers"
+msgstr "Messages de commande à vos clients"
+
+msgid "Sent to the billing phone when an order reaches the status."
+msgstr "Envoyés au téléphone de facturation quand une commande passe à cet état."
+
+#, php-format
+msgid "You can use: %s"
+msgstr "Vous pouvez utiliser : %s"
+
+msgid "{payment_link} is a mobile money link: the order is marked as paid once the customer has paid. It needs your mobile money account in Communiktor and a store in CFA francs (XAF). Otherwise it is the payment page of your store."
+msgstr "{payment_link} est un lien mobile money : la commande passe à l'état payé dès que le client a payé. Il faut votre compte mobile money dans Communiktor et une boutique en francs CFA (XAF). Sinon, c'est la page de paiement de votre boutique."
+
+msgid "Send a message"
+msgstr "Envoyer un message"
+
+msgid "New order alert"
+msgstr "Alerte de nouvelle commande"
+
+msgid "A WhatsApp message to your number for each new order. You can use the same words as above, and {phone} and {admin_url}."
+msgstr "Un message WhatsApp sur votre numéro à chaque nouvelle commande. Vous pouvez utiliser les mêmes mots que ci-dessus, ainsi que {phone} et {admin_url}."
+
+msgid "Alert me"
+msgstr "M'alerter"
+
+msgid "Send me a message for each new order"
+msgstr "M'envoyer un message à chaque nouvelle commande"
+
+msgid "Abandoned carts"
+msgstr "Paniers abandonnés"
+
+msgid "When a customer types their phone number at checkout but does not order, they get one reminder after the delay. You can use: {first_name} {items} {cart_total} {cart_url} {site_name}."
+msgstr "Quand un client écrit son numéro de téléphone au moment de payer mais ne commande pas, il reçoit un seul rappel après le délai. Vous pouvez utiliser : {first_name} {items} {cart_total} {cart_url} {site_name}."
+
+msgid "Remind them"
+msgstr "Relancer"
+
+msgid "Send one WhatsApp reminder for an abandoned cart"
+msgstr "Envoyer un rappel WhatsApp pour un panier abandonné"
+
+msgid "After (minutes)"
+msgstr "Après (minutes)"
+
+msgid "WhatsApp number check"
+msgstr "Vérification du numéro WhatsApp"
+
+msgid "Before an order is placed, the customer receives a code on WhatsApp and types it at checkout. Codes are paid from your Communiktor message credit."
+msgstr "Avant de valider la commande, le client reçoit un code sur WhatsApp et l'écrit sur la page de paiement. Les codes sont pris sur votre crédit de messages Communiktor."
+
+msgid "Check the number"
+msgstr "Vérifier le numéro"
+
+msgid "Ask for a WhatsApp code at checkout"
+msgstr "Demander un code WhatsApp au moment de payer"
+
+msgid "Codes leave from"
+msgstr "Les codes partent de"
+
+msgid "The number of Communiktor (nothing to connect)"
+msgstr "Numéro de Communiktor (rien à connecter)"
+
+msgid "My WhatsApp number, chosen above"
+msgstr "Mon numéro WhatsApp, choisi plus haut"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Template"
+msgstr "Modèle"
+
+msgid "Paste your API key and save."
+msgstr "Collez votre clé d'API et enregistrez."
+
+#, php-format
+msgid "Connected to %1$s. Credit: %2$s FCFA."
+msgstr "Connecté à %1$s. Crédit : %2$s FCFA."
+
+#, php-format
+msgid "Not connected: %s"
+msgstr "Non connecté : %s"
+
+msgid "Codes from the number of Communiktor are not available for your account at the moment: send them from your number."
+msgstr "Les codes envoyés par le numéro de Communiktor ne sont pas disponibles pour votre compte en ce moment : envoyez-les depuis votre numéro."
+
+msgid "You cannot do this."
+msgstr "Vous n'avez pas le droit de faire cela."
+
+msgid "Save your WhatsApp number with its country code first."
+msgstr "Enregistrez d'abord votre numéro WhatsApp avec son indicatif."
+
+msgid "Choose the number that sends the messages, and save first."
+msgstr "Choisissez d'abord le numéro qui envoie les messages, puis enregistrez."
+
+msgid "Choose a template for the new order alert, save, then try again: the test sends it."
+msgstr "Choisissez un modèle pour l'alerte de nouvelle commande, enregistrez, puis réessayez : c'est lui que le test envoie."
+
+msgid "Sent. Check your WhatsApp."
+msgstr "Envoyé. Regardez votre WhatsApp."
+
+msgid "Choose a template"
+msgstr "Choisissez un modèle"
+
+msgid "This number has no approved template yet. Create one in Communiktor, on the page of the number."
+msgstr "Ce numéro n'a pas encore de modèle approuvé. Créez-en un dans Communiktor, sur la page du numéro."
+
+msgid "On the official WhatsApp API, the first message to a customer is a template approved by Meta."
+msgstr "Avec l'API officielle de WhatsApp, le premier message à un client est un modèle approuvé par Meta."
+
+#, php-format
+msgid "Variable %s"
+msgstr "Variable %s"
+
+msgid "Header"
+msgstr "En-tête"
+
+msgid "Address of the header file"
+msgstr "Adresse du fichier de l'en-tête"
+
+#, php-format
+msgid "Button \"%s\""
+msgstr "Bouton « %s »"
+
+msgid "Loading…"
+msgstr "Chargement…"
+
+msgid "Sending…"
+msgstr "Envoi…"
+
+msgid "The test could not be sent."
+msgstr "Le test n'a pas pu être envoyé."
+
+msgid "Waiting for payment"
+msgstr "En attente de paiement"
+
+msgid "On hold"
+msgstr "En attente"
+
+msgid "Processing (paid)"
+msgstr "En cours (payée)"
+
+msgid "Completed"
+msgstr "Terminée"
+
+msgid "Cancelled"
+msgstr "Annulée"
+
+msgid "Refunded"
+msgstr "Remboursée"
+
+msgid "Payment failed"
+msgstr "Paiement échoué"
+
+msgid "Check your WhatsApp number"
+msgstr "Vérifiez votre numéro WhatsApp"
+
+msgid "Get a code on WhatsApp"
+msgstr "Recevoir un code sur WhatsApp"
+
+msgid "Send a new code"
+msgstr "Renvoyer un code"
+
+msgid "Code received"
+msgstr "Code reçu"
+
+msgid "Check"
+msgstr "Vérifier"
+
+msgid "Number checked."
+msgstr "Numéro vérifié."
+
+msgid "Code sent on WhatsApp."
+msgstr "Code envoyé sur WhatsApp."
+
+msgid "Type your phone number first."
+msgstr "Écrivez d'abord votre numéro de téléphone."
+
+msgid "Something went wrong. Try again."
+msgstr "Une erreur est survenue. Réessayez."
+
+msgid "We may send you a reminder on WhatsApp if you do not finish your order."
+msgstr "Nous pouvons vous envoyer un rappel sur WhatsApp si vous ne terminez pas votre commande."
+
+msgid "Write your number with its country code, such as +237 690 00 00 00."
+msgstr "Écrivez votre numéro avec son indicatif, par exemple +237 690 00 00 00."
+
+msgid "Too many codes asked for. Try again later."
+msgstr "Trop de codes demandés. Réessayez plus tard."
+
+msgid "Wait a little before you ask for another code."
+msgstr "Attendez un peu avant de demander un autre code."
+
+msgid "The code could not be sent. Check that this number is on WhatsApp, or contact the store."
+msgstr "Le code n'a pas pu être envoyé. Vérifiez que ce numéro est sur WhatsApp, ou contactez la boutique."
+
+msgid "Ask for a code first."
+msgstr "Demandez d'abord un code."
+
+msgid "Check your WhatsApp number with the code you receive before placing the order."
+msgstr "Vérifiez votre numéro WhatsApp avec le code reçu avant de valider la commande."
+
+#, php-format
+msgid "This is not the right code. Attempts left: %d."
+msgstr "Ce code n'est pas le bon. Il reste %d essai(s)."
+
+msgid "This code does not work anymore. Ask for a new one."
+msgstr "Ce code n'est plus valable. Demandez-en un nouveau."
